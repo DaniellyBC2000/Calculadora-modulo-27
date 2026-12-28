@@ -1,0 +1,94 @@
+@use 'variaveis' as vars;
+
+body {
+    background: linear-gradient(135deg,
+            vars.$cor-calculo-1,
+            vars.$cor-calculo-3 );
+    font-family: vars.$font-primary;
+}
+
+.container {
+    padding-bottom: 3rem;
+}
+
+.card {
+    border: none;
+    border-radius: 16px;
+    background-color: vars.$cor-calculo-2;
+}
+
+h1 {
+    color: vars.$cor-calculo-3;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    font-family: vars.$font-title;
+}
+
+.result-card {
+    background: vars.$cor-calculo-3;
+    padding: 1.5rem;
+    border-radius: 16px;
+    text-align: center;
+
+    h2 {
+        margin: 0;
+        font-weight: 600;
+        color: vars.$cor-calculo-2;
+    }
+}
+
+h2 {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: vars.$cor-calculo-5;
+}
+
+select {
+    border-radius: 16px;
+    border: 1px solid vars.$cor-calculo-5;
+    cursor: pointer;
+
+    &:focus {
+        border-color: vars.$cor-calculo-4;
+        box-shadow: 0 0 0 3px rgba(vars.$cor-calculo-4, 0.25);
+    }
+}
+
+.operation-options {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+.operation-option {
+    padding: 12px;
+    border: 1px solid vars.$cor-calculo-2;
+    border-radius: 8px;
+    background: vars.$cor-calculo-2;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.operation-option.selected {
+    border: 2px solid vars.$cor-calculo-6;
+    background: vars.$cor-calculo-1;
+    color: vars.$cor-calculo-2;
+}
+
+.operation-symbol {
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.operation-label {
+    font-size: 0.95rem;
+}
+
+@media (max-width: 576px) {
+    .operation-label {
+        display: none;
+    }
+}

@@ -15,23 +15,23 @@ const operations = [
             <div class="card mt-5">
                 <div class="card-body">
                     <div class="operationBtn">
-                        <h2 class="text-center">Escolha uma operação</h2>
+                            <div class="operation-select">
+                                <label for="operationInput">Escolha uma operação:</label>
 
-                        <div class="operation-options">
-                            <button
-                                v-for="item in operations"
-                                :key="item.value"
-                                type="button"
-                                class="operation-option"
-                                :class="{ selected: operation === item.value }"
-                                :aria-pressed="operation === item.value"
-                                @click="operation = item.value"
-                            >
-                                <span class="operation-symbol">{{ item.value }}</span>
-                                <span class="operation-label">{{ item.label }}</span>
-                                <span v-if="operation === item.value">✓</span>
-                            </button>
-                        </div>
+                                <select
+                                    id="operationInput"
+                                    class="form-select"
+                                    v-model="operation"
+                                >
+                                    <option
+                                        v-for="item in operations"
+                                        :key="item.value"
+                                        :value="item.value"
+                                    >
+                                        {{ item.value }} {{ item.label }}
+                                    </option>
+                                </select>
+                            </div>
                     </div>
                 </div>
             </div>

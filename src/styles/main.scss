@@ -54,28 +54,30 @@ select {
     }
 }
 
-.operation-options {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 10px;
-}
+.operation-select {
+    label {
+        display: block;
+        margin-bottom: 10px;
+        color: vars.$cor-calculo-5;
+        font-weight: 600;
+    }
 
-.operation-option {
-    padding: 12px;
-    border: 1px solid vars.$cor-calculo-2;
-    border-radius: 8px;
-    background: vars.$cor-calculo-2;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-}
+    select {
+        width: 100%;
+        padding: 12px;
+        border-radius: 12px;
+        border: 1px solid vars.$cor-calculo-4;
+        background-color: vars.$cor-calculo-2;
+        color: vars.$cor-calculo-3;
+        font-family: vars.$font-primary;
+        cursor: pointer;
 
-.operation-option.selected {
-    border: 2px solid vars.$cor-calculo-6;
-    background: vars.$cor-calculo-1;
-    color: vars.$cor-calculo-2;
+        &:focus {
+            border-color: vars.$cor-calculo-6;
+            box-shadow: 0 0 0 3px rgba(vars.$cor-calculo-6, 0.20);
+            outline: none;
+        }
+    }
 }
 
 .operation-symbol {
